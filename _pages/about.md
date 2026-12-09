@@ -27,6 +27,6 @@ I received my MSc in Electrical Engineering (Communication Systems) from Sharif 
 During my master’s, I also worked in industry, designing and implementing a QPSK wireless communication link on an FPGA-based SDR platform.
 
 
-## Contact
+<!-- ## Contact
 
-For research discussions and collaboration, you can reach me at [m.sadeghi.gh1996@gmail.com](mailto:m.sadeghi.gh1996@gmail.com).
+For research discussions and collaboration, you can reach me at [m.sadeghi.gh1996@gmail.com](mailto:m.sadeghi.gh1996@gmail.com). -->
