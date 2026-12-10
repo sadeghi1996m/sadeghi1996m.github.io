@@ -16,8 +16,8 @@ In 2023, I joined GIPSA-lab in Grenoble as part of the cotutelle program, under 
 
 ## Research interests
 
-- Graph signal processing and machine learning
 - Biomedical data analysis
+- Graph signal processing and machine learning
 - Inverse problems
 
 ## Background
